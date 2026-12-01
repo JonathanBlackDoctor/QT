@@ -74,17 +74,17 @@
         ],
         "passage": "이사야 43:1-13",
         "evidenceHash": "28e615dd6f27c721b8114fb391269f749093140be94c34c313a7b4bbcf75827a",
-        "summary": null,
-        "summaryStatus": "failed",
-        "summaryError": "요약 생성 또는 근거 검증에 실패했습니다. 확보한 자료와 기존 본문은 보존했습니다.",
+        "summary": "이사야서는 이스라엘의 불순종과 지도자들의 부패에 대한 하나님의 심판 경고로 시작합니다. 이 심판은 앗수르와 바벨론을 통해 임할 것이며, 결국 예루살렘의 멸망과 백성의 포로 생활로 이어질 것이라고 말합니다. 그러나 이사야는 심판이 끝이 아님을 강조하며, 하나님께서 다윗의 후손을 통해 새로운 왕을 보내시고, 이스라엘을 정화하여 모든 민족에게 구원을 베푸실 것이라는 희망의 메시지를 전합니다. 특히 고난받는 종의 등장을 통해 백성의 죄를 대속하고, 새 예루살렘과 새 창조를 통해 모든 민족이 하나님의 언약 백성이 되는 궁극적인 회복과 평화의 비전을 제시합니다. 이처럼 이사야서는 심판 속에서도 변치 않는 하나님의 언약적 신실함과 온 세상을 향한 구원 계획을 선포합니다.",
+        "evidenceQuotes": [
+          "Isaiah brought with him a warning about God’s judgment, telling Israel’s corrupt leaders that their rebellion against the covenant with God would come at a cost.",
+          "But chapters 1-39 also present a message of hope, that after the exile, God’s covenant promises would be fulfilled."
+        ],
+        "summaryStatus": "ready",
+        "model": "configured AI provider",
         "summaryAttempts": [
           {
             "model": "configured AI provider",
-            "outcome": "evidence_validation_failed"
-          },
-          {
-            "model": "configured AI provider",
-            "outcome": "evidence_validation_failed"
+            "outcome": "ok"
           }
         ]
       },
@@ -190,6 +190,12 @@
       "url": "https://biblehub.com/isaiah/43.htm",
       "usedFor": "summary, context, commentary, christological, lifeApplication, questions",
       "evidenceLevel": "direct"
+    },
+    {
+      "label": "바이블프로젝트 · Isaiah",
+      "url": "https://bibleproject.com/guides/book-of-isaiah/",
+      "usedFor": "책 전체의 흐름과 본문 연결 (공식 해설 본문)",
+      "evidenceLevel": "direct"
     }
   ],
   "evidenceMeta": {
@@ -206,7 +212,7 @@
     "projectSources": {
       "bibleproject": {
         "status": "ready",
-        "summaryStatus": "failed",
+        "summaryStatus": "ready",
         "checkedAt": "2026-11-25T23:39:56.364Z"
       },
       "readingjesus": {
@@ -217,5 +223,5 @@
     }
   },
   "generatedAt": "2026-12-01T01:48:24.442Z",
-  "projectEnrichedAt": "2026-12-01T01:48:51.976Z"
+  "projectEnrichedAt": "2026-12-01T05:49:10.821Z"
 }

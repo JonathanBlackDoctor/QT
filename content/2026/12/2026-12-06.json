@@ -74,17 +74,17 @@
         ],
         "passage": "이사야 45:18-25",
         "evidenceHash": "28e615dd6f27c721b8114fb391269f749093140be94c34c313a7b4bbcf75827a",
-        "summary": null,
-        "summaryStatus": "failed",
-        "summaryError": "요약 생성 또는 근거 검증에 실패했습니다. 확보한 자료와 기존 본문은 보존했습니다.",
+        "summary": "이사야서는 전반부에 이스라엘의 죄악과 앗수르 및 바벨론을 통한 심판의 경고를 담고 있으며, 이는 다윗의 줄기에서 날 메시아 왕의 통치와 새 예루살렘의 소망으로 이어진다. 후반부는 바벨론 포로에서 돌아올 백성을 향한 위로와 함께, 실패한 이스라엘을 대신하여 고난을 당하고 백성을 의롭게 할 '주의 종'의 사역을 제시한다. 책의 결말은 고난받는 종을 통해 죄악이 해결되고 온 열방이 하나님의 새 창조와 언약 가족 안으로 초대받는 궁극적인 소망을 보여 준다. 제시된 본문에서 하나님이 하늘과 땅을 지으신 유일한 주권자로서 모든 백성을 구원으로 초대하며 궁극적으로 온 무릎이 그 앞에 꿇게 하신다는 내용은, 이사야서가 예언한 열방을 향한 하나님의 주권적 구원 계획과 통치가 온전히 성취될 것을 보여 주는 본문 해석적 적용으로 이해할 수 있다.",
+        "evidenceQuotes": [
+          "Isaiah brought with him a warning about God’s judgment, telling Israel’s corrupt leaders that their rebellion against the covenant with God would come at a cost.",
+          "The book of Isaiah comes to an end with a grand vision of the fulfillment of all God’s covenant promises."
+        ],
+        "summaryStatus": "ready",
+        "model": "configured AI provider",
         "summaryAttempts": [
           {
             "model": "configured AI provider",
-            "outcome": "evidence_validation_failed"
-          },
-          {
-            "model": "configured AI provider",
-            "outcome": "evidence_validation_failed"
+            "outcome": "ok"
           }
         ]
       },
@@ -190,6 +190,12 @@
       "url": "https://biblehub.com/isaiah/45.htm",
       "usedFor": "장 전체 배경 및 주석 참고",
       "evidenceLevel": "direct"
+    },
+    {
+      "label": "바이블프로젝트 · Isaiah",
+      "url": "https://bibleproject.com/guides/book-of-isaiah/",
+      "usedFor": "책 전체의 흐름과 본문 연결 (공식 해설 본문)",
+      "evidenceLevel": "direct"
     }
   ],
   "evidenceMeta": {
@@ -206,7 +212,7 @@
     "projectSources": {
       "bibleproject": {
         "status": "ready",
-        "summaryStatus": "failed",
+        "summaryStatus": "ready",
         "checkedAt": "2026-12-03T17:15:30.889Z"
       },
       "readingjesus": {
@@ -217,5 +223,5 @@
     }
   },
   "generatedAt": "2026-12-05T20:19:07.093Z",
-  "projectEnrichedAt": "2026-12-05T20:19:10.732Z"
+  "projectEnrichedAt": "2026-12-05T22:19:29.204Z"
 }

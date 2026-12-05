@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "status": "ok",
+  "date": "2026-12-06",
+  "displayDate": "2026년 12월 6일 (일)",
+  "passage": "이사야 45:18-25",
+  "title": null,
+  "verification": {
+    "overall": "직접 확인",
+    "date": "직접 확인",
+    "passage": "직접 확인",
+    "title": "확인 실패",
+    "suCommentary": "직접 확인"
+  },
+  "sections": {
+    "summary": "하나님은 하늘을 창조하시고 땅을 지어 사람이 거주하게 하신 유일한 주권자이십니다. 그분은 감추어진 곳에서 말씀하지 않으시고 의와 정직을 명백히 알리시는 분입니다. 온 땅의 백성과 우상을 의지하는 자들을 구원으로 초대하시며, 모든 무릎이 그 앞에 꿇고 오직 주님 안에 의와 힘이 있음을 고백하게 하실 것입니다.",
+    "context": "바벨론 포로기 전후의 역사적 상황 속에서 선포된 말씀으로, 하나님은 이방 왕을 세우시는 분이시며 동시에 온 세상의 유일한 구원자이심을 강조합니다. 헛된 우상을 숭배하며 고통받는 열방을 향해 참된 하나님께로 돌이킬 것을 촉구하는 맥락을 지닙니다.",
+    "projectPerspective": null,
+    "commentary": "하나님은 세상을 혼돈 속에 버려두지 않으시고 사람이 거주할 수 있는 질서와 목적을 따라 지으셨습니다. 인간의 탐욕과 불의로 어두워진 세상 속에서 하나님은 은밀하게 뜻을 감추지 않으시고 정의와 정직한 길을 분명히 드러내십니다. 무능한 우상을 따르던 이들을 향한 구원의 초청은 특정 민족을 넘어 땅끝의 모든 이들에게 향합니다. 역사의 주관자이신 하나님 앞에서 모든 인간은 스스로의 자랑을 내려놓고 오직 주님만을 의지해야 합니다.",
+    "language": null,
+    "christological": "본문은 온 땅의 백성이 주님께로 돌이켜 구원을 얻고 모든 무릎이 그 앞에 꿇게 될 것을 선포합니다. 신약 성경의 빛 아래서 볼 때, 이러한 만물의 경배와 구원의 완성은 하나님의 구원 경륜 안에서 온 세상이 주님을 향해 나아가는 궁극적 소망과 연결하여 묵상할 수 있습니다.",
+    "suApplication": "하나님은 세상을 사람이 살기 힘든 곳으로 방치하지 않으시고 새 창조의 은혜로 바로잡으시는 분입니다. 우리의 탐욕을 내려놓고 주님이 알리시는 정의와 정직의 길을 구할 때, 헛된 우상의 굴레에서 벗어나 주님의 구원과 안식 안으로 거할 수 있습니다.",
+    "lifeApplication": [
+      {
+        "area": "개인",
+        "text": "시들어 갈 유한한 조건이나 탐욕을 의지하지 않고, 오직 주님의 신실하심을 나의 자랑으로 삼습니다."
+      },
+      {
+        "area": "관계",
+        "text": "냉혹한 이기심이 가득한 세상 속에서 정직과 공의의 태도를 지키며 서로를 대합니다."
+      },
+      {
+        "area": "공동체(교회)",
+        "text": "모든 열방을 향한 하나님의 구원 초청을 기억하며 기도와 사랑으로 주님의 뜻을 전파합니다."
+      },
+      {
+        "area": "일터·세상",
+        "text": "세상의 권력이나 헛된 우상 앞에 무릎 꿇지 않고, 오직 공의와 힘이 주님께 있음을 신뢰하며 성실히 살아갑니다."
+      }
+    ],
+    "questions": [
+      "하나님이 세상을 창조하신 목적과 그분의 성품은 우리의 삶에 어떤 위로와 가르침을 줍니까?",
+      "우리가 일상에서 의지하려는 헛된 우상이나 탐욕의 굴레는 무엇이 있습니까?",
+      "모든 무릎이 주님 앞에 꿇게 된다는 진정은 오늘 우리의 삶과 고백에 어떤 변화를 요구합니까?"
+    ],
+    "prayerPoints": [
+      "온 세상에 공의를 세우시고 구원을 베푸시는 하나님께 찬양과 경배를 드립니다.",
+      "박해와 고통 속에서도 낙심하지 않는 미얀마 교회와 성도들에게 주님의 위로와 사랑이 함께 하기를 간구합니다."
+    ],
+    "projectPerspectives": {
+      "bibleproject": {
+        "provider": "bibleproject",
+        "label": "바이블프로젝트",
+        "version": 2,
+        "book": "이사야",
+        "scope": "book",
+        "status": "ready",
+        "reason": "공식 책 해설 본문을 직접 확보했습니다.",
+        "checkedAt": "2026-12-03T17:15:30.889Z",
+        "searchConfigured": false,
+        "attempts": [
+          {
+            "url": "https://bibleproject.com/guides/book-of-isaiah/",
+            "outcome": "ok"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://bibleproject.com/guides/book-of-isaiah/",
+            "title": "Isaiah",
+            "evidenceLevel": "direct",
+            "contentKind": "article"
+          }
+        ],
+        "passage": "이사야 45:18-25",
+        "evidenceHash": "28e615dd6f27c721b8114fb391269f749093140be94c34c313a7b4bbcf75827a",
+        "summary": null,
+        "summaryStatus": "failed",
+        "summaryError": "요약 생성 또는 근거 검증에 실패했습니다. 확보한 자료와 기존 본문은 보존했습니다.",
+        "summaryAttempts": [
+          {
+            "model": "configured AI provider",
+            "outcome": "evidence_validation_failed"
+          },
+          {
+            "model": "configured AI provider",
+            "outcome": "evidence_validation_failed"
+          }
+        ]
+      },
+      "readingjesus": {
+        "provider": "readingjesus",
+        "label": "리딩지저스",
+        "version": 2,
+        "book": "이사야",
+        "scope": "book",
+        "status": "metadata_only",
+        "reason": "공식 영상의 제목·채널 정보만 확인했습니다. 자막을 확보하지 못해 해설을 추측하지 않습니다.",
+        "checkedAt": "2026-12-04T22:31:42.938Z",
+        "searchConfigured": false,
+        "attempts": [
+          {
+            "url": "https://www.youtube.com/@readingjesus",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/@readingjesus/search",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=W7d-0593X_g",
+            "title": "그리스도 중심 성경읽기, 리딩지저스 🎧 오디오 바이블 | 4권 1강 3일차 | 이사야 11-15장 | 45주 성경통독",
+            "evidenceLevel": "direct",
+            "contentKind": "video_metadata",
+            "channelId": "UCDKV9zBBIEA1If3sBz_rMZQ",
+            "metadataFields": [
+              "title",
+              "channel"
+            ]
+          }
+        ],
+        "channelId": "UCDKV9zBBIEA1If3sBz_rMZQ",
+        "description": "",
+        "passage": "이사야 45:18-25",
+        "evidenceHash": null,
+        "summary": null,
+        "summaryStatus": "not_applicable"
+      }
+    }
+  },
+  "sources": [
+    {
+      "label": "성서유니온 매일성경",
+      "url": "https://sum.su.or.kr:8888/bible/today",
+      "usedFor": "본문 주해 및 적용 해설",
+      "evidenceLevel": "direct"
+    },
+    {
+      "label": "Bible Hub",
+      "url": "https://biblehub.com/isaiah/45.htm",
+      "usedFor": "장 전체 배경 및 주석 참고",
+      "evidenceLevel": "direct"
+    }
+  ],
+  "evidenceMeta": {
+    "retrievedAt": "2026-12-05T20:18:55.832Z",
+    "suDirectAttempted": true,
+    "suDirectSucceeded": true,
+    "suDirectUrl": "https://sum.su.or.kr:8888/bible/today",
+    "suDirectDateMatch": true,
+    "suDirectError": null,
+    "suDateNavigationTried": false,
+    "searchFallbackUsed": false,
+    "researchDirectCount": 2,
+    "researchMetadataCount": 0,
+    "projectSources": {
+      "bibleproject": {
+        "status": "ready",
+        "summaryStatus": "failed",
+        "checkedAt": "2026-12-03T17:15:30.889Z"
+      },
+      "readingjesus": {
+        "status": "metadata_only",
+        "summaryStatus": "not_applicable",
+        "checkedAt": "2026-12-04T22:31:42.938Z"
+      }
+    }
+  },
+  "generatedAt": "2026-12-05T20:19:07.093Z",
+  "projectEnrichedAt": "2026-12-05T20:19:10.732Z"
+}

@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "status": "ok",
+  "date": "2026-12-07",
+  "displayDate": "2026년 12월 7일 (월)",
+  "passage": "이사야 46:1-13",
+  "title": null,
+  "verification": {
+    "overall": "직접 확인",
+    "date": "직접 확인",
+    "passage": "직접 확인",
+    "title": "확인 실패",
+    "suCommentary": "직접 확인"
+  },
+  "sections": {
+    "summary": "바벨론의 주신인 벨과 느보가 엎드러지고 수레에 실려 짐이 되는 모습과 대조적으로, 하나님은 태초부터 노년에 이르기까지 백성을 품고 업어 구원하시는 유일한 참 하나님이심을 선포합니다. 하나님은 자신의 뜻과 공의를 반드시 이루시며, 완악한 자들에게 구원의 은혜를 베푸십니다.",
+    "context": "바벨론 포로 생활을 앞두고 있거나 그 시대를 살아가는 이스라엘 백성을 향한 말씀입니다. 당시 바벨론의 신들인 벨과 느보는 신년 축제 때 화려한 행렬 속에서 높임을 받았으나, 제국이 몰락할 때 오히려 짐승의 등에 실려 피난을 떠나야 하는 무거운 짐으로 전락했습니다. 하나님은 인간이 손으로 빚어 만든 무력한 우상들과 스스로를 비교할 수 없는 창조주이시며 구원자이심을 강조합니다.",
+    "projectPerspective": null,
+    "commentary": "우상은 사람이 만들어 어깨에 메고 다녀야 하므로 결국 섬기는 자들의 일상을 피폐하게 만들고 짐이 됩니다. 반면에 하나님은 백성을 짐스럽게 하시는 분이 아니라, 오히려 모태에서부터 노년에 이르기까지 친히 업고 품으시며 보호하시는 분입니다. 역사의 주관자이신 하나님은 시초부터 종말을 알리시며 자신의 계획을 반드시 성취하십니다. 따라서 눈앞의 현실이 암담할지라도 백성은 과거에 베푸셨던 하나님의 은혜를 기억하고 신뢰해야 합니다.",
+    "language": null,
+    "christological": "성경 전체의 구속사적 맥락 안에서, 하나님이 친히 백성을 품고 업어 건지시는 모습은 궁극적인 구원과 은혜를 베푸시는 하나님의 성품을 보여줍니다. 인간의 힘이나 헛된 우상이 아닌 오직 하나님의 공의와 구원에 의존해야 함을 묵상할 수 있습니다.",
+    "suApplication": "성서유니온 공식 해설 본문은 직접 확인하지 못해 생략합니다.",
+    "lifeApplication": [
+      {
+        "area": "개인",
+        "text": "내 힘으로 의지하던 헛된 확신이나 우상 같은 세속적 가치를 내려놓고 오직 하나님만 의지합니다."
+      },
+      {
+        "area": "관계",
+        "text": "주변 사람들에게 짐을 지우는 삶이 아니라 서로를 품고 격려하는 태도를 지닙니다."
+      },
+      {
+        "area": "공동체(교회)",
+        "text": "역사를 주관하시는 하나님의 신실하심을 기억하며 공동체의 위기 속에서도 소망을 잃지 않습니다."
+      },
+      {
+        "area": "일터·세상",
+        "text": "눈에 보이는 성과나 권력 대신 하나님의 공의와 진리를 삶의 기준으로 삼고 성실하게 살아갑니다."
+      }
+    ],
+    "questions": [
+      "바벨론의 우상들과 하나님은 어떤 점에서 결정적인 차이를 보입니까?",
+      "하나님이 태초부터 노년에 이르기까지 백성을 대하시는 방식은 무엇입니까?",
+      "내 삶에서 하나님 대신 의지하려 했던 세상의 짐이나 우상은 무엇입니까?"
+    ],
+    "prayerPoints": [
+      "인생의 모든 순간에 나를 업고 품어주시는 하나님의 신실하심에 감사드립니다.",
+      "내 삶의 주관자이신 하나님을 온전히 신뢰하며 그분의 공의와 구원을 구하는 삶을 살게 하소서."
+    ],
+    "projectPerspectives": {
+      "bibleproject": {
+        "provider": "bibleproject",
+        "label": "바이블프로젝트",
+        "version": 2,
+        "book": "이사야",
+        "scope": "book",
+        "status": "ready",
+        "reason": "공식 책 해설 본문을 직접 확보했습니다.",
+        "checkedAt": "2026-12-03T17:15:30.889Z",
+        "searchConfigured": false,
+        "attempts": [
+          {
+            "url": "https://bibleproject.com/guides/book-of-isaiah/",
+            "outcome": "ok"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://bibleproject.com/guides/book-of-isaiah/",
+            "title": "Isaiah",
+            "evidenceLevel": "direct",
+            "contentKind": "article"
+          }
+        ],
+        "passage": "이사야 46:1-13",
+        "evidenceHash": "28e615dd6f27c721b8114fb391269f749093140be94c34c313a7b4bbcf75827a",
+        "summary": null,
+        "summaryStatus": "failed",
+        "summaryError": "요약 생성 또는 근거 검증에 실패했습니다. 확보한 자료와 기존 본문은 보존했습니다.",
+        "summaryAttempts": [
+          {
+            "model": "configured AI provider",
+            "outcome": "model_unavailable"
+          }
+        ]
+      },
+      "readingjesus": {
+        "provider": "readingjesus",
+        "label": "리딩지저스",
+        "version": 2,
+        "book": "이사야",
+        "scope": "book",
+        "status": "metadata_only",
+        "reason": "공식 영상의 제목·채널 정보만 확인했습니다. 자막을 확보하지 못해 해설을 추측하지 않습니다.",
+        "checkedAt": "2026-12-06T20:20:21.690Z",
+        "searchConfigured": false,
+        "attempts": [
+          {
+            "url": "https://www.youtube.com/@readingjesus",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/@readingjesus/search",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=dgqrEGcgxXU",
+            "title": "이사야 48장 | 45주 성경통독",
+            "evidenceLevel": "direct",
+            "contentKind": "video_metadata",
+            "channelId": "UCDKV9zBBIEA1If3sBz_rMZQ",
+            "metadataFields": [
+              "title",
+              "channel"
+            ]
+          }
+        ],
+        "channelId": "UCDKV9zBBIEA1If3sBz_rMZQ",
+        "description": "",
+        "passage": "이사야 46:1-13",
+        "evidenceHash": null,
+        "summary": null,
+        "summaryStatus": "not_applicable"
+      }
+    }
+  },
+  "sources": [
+    {
+      "label": "성서유니온 오늘의 묵상",
+      "url": "https://sum.su.or.kr:8888/bible/today",
+      "usedFor": "본문 및 묵상 개요 확인",
+      "evidenceLevel": "direct"
+    },
+    {
+      "label": "BibleHub Isaiah 46 Commentary",
+      "url": "https://biblehub.com/isaiah/46.htm",
+      "usedFor": "본문 배경 및 주해적 요약",
+      "evidenceLevel": "direct"
+    }
+  ],
+  "evidenceMeta": {
+    "retrievedAt": "2026-12-06T20:20:07.183Z",
+    "suDirectAttempted": true,
+    "suDirectSucceeded": true,
+    "suDirectUrl": "https://sum.su.or.kr:8888/bible/today",
+    "suDirectDateMatch": true,
+    "suDirectError": null,
+    "suDateNavigationTried": false,
+    "searchFallbackUsed": false,
+    "researchDirectCount": 2,
+    "researchMetadataCount": 0,
+    "projectSources": {
+      "bibleproject": {
+        "status": "ready",
+        "summaryStatus": "failed",
+        "checkedAt": "2026-12-03T17:15:30.889Z"
+      },
+      "readingjesus": {
+        "status": "metadata_only",
+        "summaryStatus": "not_applicable",
+        "checkedAt": "2026-12-06T20:20:21.690Z"
+      }
+    }
+  },
+  "generatedAt": "2026-12-06T20:20:19.207Z",
+  "projectEnrichedAt": "2026-12-06T20:20:25.185Z"
+}

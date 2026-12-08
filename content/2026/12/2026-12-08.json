@@ -80,10 +80,6 @@
         "summaryAttempts": [
           {
             "model": "configured AI provider",
-            "outcome": "evidence_validation_failed"
-          },
-          {
-            "model": "configured AI provider",
             "outcome": "model_unavailable"
           }
         ]
@@ -217,5 +213,5 @@
     }
   },
   "generatedAt": "2026-12-08T02:56:01.521Z",
-  "projectEnrichedAt": "2026-12-08T02:56:08.582Z"
+  "projectEnrichedAt": "2026-12-08T04:25:42.850Z"
 }

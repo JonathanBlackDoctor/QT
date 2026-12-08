@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "status": "ok",
+  "date": "2026-12-08",
+  "displayDate": "2026년 12월 8일 (화)",
+  "passage": "이사야 47:1-15",
+  "title": "보좌에서 티끌로",
+  "verification": {
+    "overall": "직접 확인",
+    "date": "직접 확인",
+    "passage": "직접 확인",
+    "title": "직접 확인",
+    "suCommentary": "직접 확인"
+  },
+  "sections": {
+    "summary": "세상의 영원한 주인을 자처하며 교만과 잔혹함으로 스스로를 높였던 바벨론이 하나님의 심판을 받아 보좌에서 티끌로 낮아진다. 하나님은 이스라엘을 향한 가혹한 압제와 스스로를 신격화한 교만을 심판하시며, 세상의 헛된 주술과 지혜가 그들을 구원하지 못할 것임을 경고하신다. 오직 만군의 여호와만이 참된 구원자이시다.",
+    "context": "바벨론은 고대 근동에서 막강한 정치적·경제적 번영을 누리며 스스로 무너지지 않을 제국으로 여겼으나, 선지자는 이들의 몰락이 확실함을 선언한다. 역사적으로 바벨론은 유다를 징계하는 도구로 사용되었으나 그 과정에서 과도한 잔인함을 보였고, 결국 하나님의 주권적 심판 아래 놓이게 된다.",
+    "projectPerspective": null,
+    "commentary": "본문은 한때 화려한 공주처럼 평안을 누리던 바벨론이 맷돌을 갈며 수치를 당하는 종의 자리로 전락하는 모습을 극적으로 묘사한다. 그들은 자신 외에는 다른 이가 없다고 자만하며 타인의 고통을 돌보지 않았고, 스스로의 지혜와 수많은 주술을 의지했다. 그러나 인간의 오만과 세상의 헛된 방책은 하나님의 공의로운 심판 앞에서 짚단처럼 소멸하며, 의지했던 동맹과 점성가들도 각기 도망쳐 그 누구도 구원할 수 없게 된다.",
+    "language": null,
+    "christological": "인간의 교만과 세상의 권력이 스스로를 구원할 수 없음을 보여주는 본문 속에서, 성경 전체의 거대한 구속 서사는 오직 하나님만이 유일한 구원자이심을 강조한다. 엄위로운 심판 중에도 만군의 여호와께서 자기 백성을 건지시는 구원자로 계시된다는 점에서, 헛된 힘을 의지하지 않고 오직 주님을 신뢰해야 할 신학적 당위성을 발견할 수 있다.",
+    "suApplication": "바벨론은 자신이 영원한 여주인이 될 것이라 착각하며 교만에 빠졌으나 하나님은 이를 심판하신다. 우리 역시 내 힘과 지혜를 의지하며 하나님을 삶의 자리에서 밀어내고 있지는 않은지 돌아보아야 한다. 인생의 위기 속에서 세상의 헛된 방책이나 인맥을 의지하지 않고 오직 참된 구원자이신 하나님께로 나아가야 한다.",
+    "lifeApplication": [
+      {
+        "area": "개인",
+        "text": "내 삶에 스며든 교만한 자기 신뢰와 헛된 지혜를 내려놓고 주님의 주권을 인정한다."
+      },
+      {
+        "area": "관계",
+        "text": "타인의 연약함을 억압하거나 권력을 남용하지 않고 긍휼과 겸손으로 대한다."
+      },
+      {
+        "area": "공동체(교회)",
+        "text": "공동체가 세상의 방식이나 화려한 기교를 의지하지 않고 오직 주님만을 의뢰하도록 서로 권면한다."
+      },
+      {
+        "area": "일터·세상",
+        "text": "불확실한 미래와 위기 앞에서 세상의 요행이나 헛된 지혜를 좇지 않고 정직하게 행한다."
+      }
+    ],
+    "questions": [
+      "바벨론이 스스로를 높이며 범했던 가장 큰 영적 태도는 무엇인가?",
+      "내 삶에서 하나님을 의지하기보다 더 신뢰하고 있는 세상의 지혜나 자원은 무엇인가?",
+      "인생의 어려움이 찾아올 때 헛된 방책 대신 주님을 신뢰하기 위해 결단할 부분은 무엇인가?"
+    ],
+    "prayerPoints": [
+      "마음속에 자라나는 교만함을 버리게 하시고 겸손히 주님의 주권을 인정하게 하소서.",
+      "세상의 헛된 지혜나 방책을 의지하지 않고 오직 참된 구원자이신 하나님만 바라보게 하소서."
+    ],
+    "projectPerspectives": {
+      "bibleproject": {
+        "provider": "bibleproject",
+        "label": "바이블프로젝트",
+        "version": 2,
+        "book": "이사야",
+        "scope": "book",
+        "status": "ready",
+        "reason": "공식 책 해설 본문을 직접 확보했습니다.",
+        "checkedAt": "2026-12-03T17:15:30.889Z",
+        "searchConfigured": false,
+        "attempts": [
+          {
+            "url": "https://bibleproject.com/guides/book-of-isaiah/",
+            "outcome": "ok"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://bibleproject.com/guides/book-of-isaiah/",
+            "title": "Isaiah",
+            "evidenceLevel": "direct",
+            "contentKind": "article"
+          }
+        ],
+        "passage": "이사야 47:1-15",
+        "evidenceHash": "28e615dd6f27c721b8114fb391269f749093140be94c34c313a7b4bbcf75827a",
+        "summary": null,
+        "summaryStatus": "failed",
+        "summaryError": "요약 생성 또는 근거 검증에 실패했습니다. 확보한 자료와 기존 본문은 보존했습니다.",
+        "summaryAttempts": [
+          {
+            "model": "configured AI provider",
+            "outcome": "evidence_validation_failed"
+          },
+          {
+            "model": "configured AI provider",
+            "outcome": "model_unavailable"
+          }
+        ]
+      },
+      "readingjesus": {
+        "provider": "readingjesus",
+        "label": "리딩지저스",
+        "version": 2,
+        "book": "이사야",
+        "scope": "book",
+        "status": "metadata_only",
+        "reason": "공식 영상의 제목·채널 정보만 확인했습니다. 자막을 확보하지 못해 해설을 추측하지 않습니다.",
+        "checkedAt": "2026-12-08T02:56:05.268Z",
+        "searchConfigured": false,
+        "attempts": [
+          {
+            "url": "https://www.youtube.com/@readingjesus",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/@readingjesus/search",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=W7d-0593X_g",
+            "title": "그리스도 중심 성경읽기, 리딩지저스 🎧 오디오 바이블 | 4권 1강 3일차 | 이사야 11-15장 | 45주 성경통독",
+            "evidenceLevel": "direct",
+            "contentKind": "video_metadata",
+            "channelId": "UCDKV9zBBIEA1If3sBz_rMZQ",
+            "metadataFields": [
+              "title",
+              "channel"
+            ]
+          }
+        ],
+        "channelId": "UCDKV9zBBIEA1If3sBz_rMZQ",
+        "description": "",
+        "passage": "이사야 47:1-15",
+        "evidenceHash": null,
+        "summary": null,
+        "summaryStatus": "not_applicable"
+      }
+    }
+  },
+  "sources": [
+    {
+      "label": "성서유니온 매일성경",
+      "url": "https://sum.su.or.kr:8888/bible/today",
+      "usedFor": "본문 구조 및 묵상 포인트 제공",
+      "evidenceLevel": "direct"
+    },
+    {
+      "label": "BibleHub",
+      "url": "https://biblehub.com/isaiah/47.htm",
+      "usedFor": "장 전체 주석 및 역사적 배경 참고",
+      "evidenceLevel": "direct"
+    }
+  ],
+  "evidenceMeta": {
+    "retrievedAt": "2026-12-08T02:55:49.047Z",
+    "suDirectAttempted": true,
+    "suDirectSucceeded": true,
+    "suDirectUrl": "https://sum.su.or.kr:8888/bible/today",
+    "suDirectDateMatch": true,
+    "suDirectError": null,
+    "suDateNavigationTried": false,
+    "searchFallbackUsed": false,
+    "researchDirectCount": 2,
+    "researchMetadataCount": 0,
+    "projectSources": {
+      "bibleproject": {
+        "status": "ready",
+        "summaryStatus": "failed",
+        "checkedAt": "2026-12-03T17:15:30.889Z"
+      },
+      "readingjesus": {
+        "status": "metadata_only",
+        "summaryStatus": "not_applicable",
+        "checkedAt": "2026-12-08T02:56:05.268Z"
+      }
+    }
+  },
+  "generatedAt": "2026-12-08T02:56:01.521Z",
+  "projectEnrichedAt": "2026-12-08T02:56:08.582Z"
+}

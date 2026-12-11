@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "status": "ok",
+  "date": "2026-12-11",
+  "displayDate": "2026년 12월 11일 (금)",
+  "passage": "이사야 49:1-13",
+  "title": null,
+  "verification": {
+    "overall": "직접 확인",
+    "date": "직접 확인",
+    "passage": "직접 확인",
+    "title": "확인 실패",
+    "suCommentary": "직접 확인"
+  },
+  "sections": {
+    "summary": "하나님은 태초부터 부르신 종의 입에 말씀을 두어 사명을 감당하게 하십니다. 종의 수고가 헛되이 보일지라도 하나님은 그를 통해 백성을 돌아오게 하시고 열방에 구원을 베푸십니다. 은혜의 날에 주님은 포로 된 자들을 이끌어 내시며 온 땅에 참된 위로와 기쁨을 선포하십니다.",
+    "context": "본문은 이사야서의 두 번째 종의 노래에 해당합니다. 바벨론 포로기 및 이후의 회복을 내다보는 역사적 배경 속에서, 하나님은 이스라엘의 경계를 넘어 온 열방을 구원하시는 크신 계획을 드러내십니다. 세상의 무력이 아니라 하나님의 말씀과 은혜로 이루어지는 구원 사역의 성격을 보여줍니다.",
+    "projectPerspective": null,
+    "commentary": "하나님은 모태에서부터 종을 지명하여 부르시고, 그의 입을 날카로운 칼과 화살처럼 준비시키십니다. 이는 강력한 하나님의 말씀으로 구원 사역을 성취하시기 위함입니다. 종은 자신의 수고가 헛된 것처럼 보여 잠시 절망하기도 하지만, 최종적인 판단과 보응을 하나님께 온전히 맡깁니다. 하나님은 이스라엘을 회복시키는 일을 넘어 그를 이방의 빛으로 삼아 구원이 땅끝까지 이르게 하십니다. 포로 된 자들과 흑암에 처한 이들을 향해 나오라 선포하시며, 메마르지 않는 샘물 근원으로 인도하시고 온 우주적인 찬송을 받으십니다.",
+    "language": null,
+    "christological": "본문에서 나타나는 부르심과 열방을 위한 빛으로서의 사명은, 복음서와 사도행전의 기록을 통해 온 세상에 구원을 전파하는 사역과 깊은 주제적 공명을 이룹니다. 다만 본문 자체의 문맥과 한정된 증거에 비추어 볼 때, 이 구절은 하나님의 뜻을 받들어 고난과 순종으로 온 세상에 구원을 비추는 종의 모범과 사명을 보여줍니다.",
+    "suApplication": "즉각적인 성과나 눈에 보이는 열매가 없을지라도 낙심하지 않고, 우리의 수고를 아시는 하나님께 최종 평가를 맡겨야 합니다. 내 울타리를 넘어 세상과 열방을 향하시는 하나님의 따뜻한 시선을 품고 순종의 길을 걸어가야 합니다.",
+    "lifeApplication": [
+      {
+        "area": "개인",
+        "text": "당장의 성과가 보이지 않는 자리에서도 나를 부르신 주님의 뜻을 기억하고 신실하게 머물기"
+      },
+      {
+        "area": "관계",
+        "text": "어려움과 곤경에 처한 이웃을 외면하지 않고 하나님의 긍휼과 위로의 손길을 전하기"
+      },
+      {
+        "area": "공동체(교회)",
+        "text": "교회가 내부의 울타리를 넘어 세상을 향한 빛과 구원의 통로라는 사명을 함께 나누기"
+      },
+      {
+        "area": "일터·세상",
+        "text": "공정함과 긍휼이 필요한 삶의 현장에서 하나님의 정의와 사랑을 태도와 말로 드러내기"
+      }
+    ],
+    "questions": [
+      "종이 겪은 헛수고 같은 현실 속에서 하나님을 신뢰했던 태도는 내 삶에 어떤 도전이 되는가?",
+      "이스라엘의 회복을 넘어 땅끝까지 향하는 하나님의 시선은 나의 기도와 관심을 어디로 이끄는가?",
+      "주님이 베푸신 위로와 회복의 은혜를 경험하며 내 삶에서 찬양을 올려드릴 부분은 무엇인가?"
+    ],
+    "prayerPoints": [
+      "낙심되는 현실 속에서도 내 수고를 아시는 하나님을 신뢰하며 부르심의 자리를 지키게 하소서.",
+      "세상의 아픔과 곤경을 외면하지 않고 주님의 따뜻한 위로와 구원의 빛을 전하는 통로가 되게 하소서."
+    ],
+    "projectPerspectives": {
+      "bibleproject": {
+        "provider": "bibleproject",
+        "label": "바이블프로젝트",
+        "version": 2,
+        "book": "이사야",
+        "scope": "book",
+        "status": "ready",
+        "reason": "공식 책 해설 본문을 직접 확보했습니다.",
+        "checkedAt": "2026-12-11T02:31:05.609Z",
+        "searchConfigured": false,
+        "attempts": [
+          {
+            "url": "https://bibleproject.com/guides/book-of-isaiah/",
+            "outcome": "ok"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://bibleproject.com/guides/book-of-isaiah/",
+            "title": "Isaiah",
+            "evidenceLevel": "direct",
+            "contentKind": "article"
+          }
+        ],
+        "passage": "이사야 49:1-13",
+        "evidenceHash": "28e615dd6f27c721b8114fb391269f749093140be94c34c313a7b4bbcf75827a",
+        "summary": "이사야서는 하나님의 심판 경고와 다윗의 계보에서 올 메시아 왕에 대한 소망을 전하며, 바벨론 포로기를 거쳐 회복과 새 창조의 완성을 바라보는 거대한 흐름을 보여줍니다. 전반부는 예루살렘과 열방을 향한 심판과 회복의 예언을 담고 있으며, 후반부는 포로 이후의 소망과 고난받는 종을 통한 구속의 사역을 선포합니다. 최종적으로 하나님의 종들과 모든 열방이 새 하늘과 새 땅에서 하나님의 은혜를 누리게 되는 비전으로 마칩니다.",
+        "evidenceQuotes": [
+          "Isaiah lived in Jerusalem during the latter half of Israel’s kingdom period and spoke to the leaders of Jerusalem and Judah on God’s behalf.",
+          "The book of Isaiah comes to an end with a grand vision of the fulfillment of all God’s covenant promises."
+        ],
+        "summaryStatus": "ready",
+        "model": "configured AI provider",
+        "summaryAttempts": [
+          {
+            "model": "configured AI provider",
+            "outcome": "evidence_validation_failed"
+          },
+          {
+            "model": "configured AI provider",
+            "outcome": "ok"
+          }
+        ]
+      },
+      "readingjesus": {
+        "provider": "readingjesus",
+        "label": "리딩지저스",
+        "version": 2,
+        "book": "이사야",
+        "scope": "book",
+        "status": "metadata_only",
+        "reason": "공식 영상의 제목·채널 정보만 확인했습니다. 자막을 확보하지 못해 해설을 추측하지 않습니다.",
+        "checkedAt": "2026-12-11T02:31:09.051Z",
+        "searchConfigured": false,
+        "attempts": [
+          {
+            "url": "https://www.youtube.com/@readingjesus",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/@readingjesus/search",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "ok"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "playback_login_required"
+          },
+          {
+            "url": "https://www.youtube.com/watch",
+            "outcome": "player_metadata_unavailable"
+          },
+          {
+            "url": "https://www.youtube.com/oembed",
+            "outcome": "ok"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=W7d-0593X_g",
+            "title": "그리스도 중심 성경읽기, 리딩지저스 🎧 오디오 바이블 | 4권 1강 3일차 | 이사야 11-15장 | 45주 성경통독",
+            "evidenceLevel": "direct",
+            "contentKind": "video_metadata",
+            "channelId": "UCDKV9zBBIEA1If3sBz_rMZQ",
+            "metadataFields": [
+              "title",
+              "channel"
+            ]
+          }
+        ],
+        "channelId": "UCDKV9zBBIEA1If3sBz_rMZQ",
+        "description": "",
+        "passage": "이사야 49:1-13",
+        "evidenceHash": null,
+        "summary": null,
+        "summaryStatus": "not_applicable"
+      }
+    }
+  },
+  "sources": [
+    {
+      "label": "성서유니온 매일성경",
+      "url": "https://sum.su.or.kr:8888/bible/today",
+      "usedFor": "본문 해설 및 묵상 흐름 참조",
+      "evidenceLevel": "direct"
+    },
+    {
+      "label": "BibleHub",
+      "url": "https://biblehub.com/isaiah/49.htm",
+      "usedFor": "장 전체 구조 및 신약적 배경 참고",
+      "evidenceLevel": "direct"
+    },
+    {
+      "label": "바이블프로젝트 · Isaiah",
+      "url": "https://bibleproject.com/guides/book-of-isaiah/",
+      "usedFor": "책 전체의 흐름과 본문 연결 (공식 해설 본문)",
+      "evidenceLevel": "direct"
+    }
+  ],
+  "evidenceMeta": {
+    "retrievedAt": "2026-12-11T02:30:53.401Z",
+    "suDirectAttempted": true,
+    "suDirectSucceeded": true,
+    "suDirectUrl": "https://sum.su.or.kr:8888/bible/today",
+    "suDirectDateMatch": true,
+    "suDirectError": null,
+    "suDateNavigationTried": false,
+    "searchFallbackUsed": false,
+    "researchDirectCount": 2,
+    "researchMetadataCount": 0,
+    "projectSources": {
+      "bibleproject": {
+        "status": "ready",
+        "summaryStatus": "ready",
+        "checkedAt": "2026-12-11T02:31:05.609Z"
+      },
+      "readingjesus": {
+        "status": "metadata_only",
+        "summaryStatus": "not_applicable",
+        "checkedAt": "2026-12-11T02:31:09.051Z"
+      }
+    }
+  },
+  "generatedAt": "2026-12-11T02:31:04.944Z",
+  "projectEnrichedAt": "2026-12-11T02:31:12.528Z"
+}

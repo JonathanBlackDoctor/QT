@@ -84,7 +84,7 @@
           },
           {
             "model": "configured AI provider",
-            "outcome": "evidence_validation_failed"
+            "outcome": "model_unavailable"
           }
         ]
       },
@@ -223,5 +223,5 @@
     }
   },
   "generatedAt": "2026-12-17T15:44:45.575Z",
-  "projectEnrichedAt": "2026-12-17T15:44:51.551Z"
+  "projectEnrichedAt": "2026-12-17T19:45:34.935Z"
 }

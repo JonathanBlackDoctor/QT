@@ -74,17 +74,17 @@
         ],
         "passage": "이사야 56:1-8",
         "evidenceHash": "28e615dd6f27c721b8114fb391269f749093140be94c34c313a7b4bbcf75827a",
-        "summary": null,
-        "summaryStatus": "failed",
-        "summaryError": "요약 생성 또는 근거 검증에 실패했습니다. 확보한 자료와 기존 본문은 보존했습니다.",
+        "summary": "이사야서는 이스라엘의 지도자들과 열방을 향한 하나님의 심판 경고와 다윗의 계보에서 올 메시아 왕을 통한 구원의 소망을 복합적인 문학 구조로 전합니다. 전반부는 바벨론 포로로 이어질 심판과 그 속에서 보존될 거룩한 씨앗을 다루고, 후반부는 포로기 이후의 회복과 고난받는 종의 대속적 죽음을 통해 만민을 향한 언약과 새 창조의 완성을 약속합니다. 이러한 책 전체의 흐름은 포로 귀환 후 소외된 이방인과 고자들을 포함한 만민을 하나님의 거룩한 언약 공동체로 초청하여 예배하게 하시는 본문 target의 약속이 궁극적인 구속 경륜의 성취임을 보여줍니다.",
+        "evidenceQuotes": [
+          "Isaiah lived in Jerusalem during the latter half of Israel’s kingdom period and spoke to the leaders of Jerusalem and Judah on God’s behalf.",
+          "The book of Isaiah comes to an end with a grand vision of the fulfillment of all God’s covenant promises."
+        ],
+        "summaryStatus": "ready",
+        "model": "configured AI provider",
         "summaryAttempts": [
           {
             "model": "configured AI provider",
-            "outcome": "evidence_validation_failed"
-          },
-          {
-            "model": "configured AI provider",
-            "outcome": "model_unavailable"
+            "outcome": "ok"
           }
         ]
       },
@@ -190,6 +190,12 @@
       "url": "https://biblehub.com/isaiah/56.htm",
       "usedFor": "장 전체 주석 및 배경 정보",
       "evidenceLevel": "direct"
+    },
+    {
+      "label": "바이블프로젝트 · Isaiah",
+      "url": "https://bibleproject.com/guides/book-of-isaiah/",
+      "usedFor": "책 전체의 흐름과 본문 연결 (공식 해설 본문)",
+      "evidenceLevel": "direct"
     }
   ],
   "evidenceMeta": {
@@ -206,7 +212,7 @@
     "projectSources": {
       "bibleproject": {
         "status": "ready",
-        "summaryStatus": "failed",
+        "summaryStatus": "ready",
         "checkedAt": "2026-12-18T17:38:51.960Z"
       },
       "readingjesus": {
@@ -217,5 +223,5 @@
     }
   },
   "generatedAt": "2026-12-18T17:38:51.184Z",
-  "projectEnrichedAt": "2026-12-18T17:39:04.717Z"
+  "projectEnrichedAt": "2026-12-18T19:54:03.342Z"
 }

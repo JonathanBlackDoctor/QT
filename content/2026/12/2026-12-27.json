@@ -74,17 +74,17 @@
         ],
         "passage": "이사야 63:1-14",
         "evidenceHash": "28e615dd6f27c721b8114fb391269f749093140be94c34c313a7b4bbcf75827a",
-        "summary": null,
-        "summaryStatus": "failed",
-        "summaryError": "요약 생성 또는 근거 검증에 실패했습니다. 확보한 자료와 기존 본문은 보존했습니다.",
+        "summary": "이사야서는 앗시리아와 바빌론의 침공과 예루살렘의 멸망을 경고하는 심판의 메시지로 시작하지만, 다윗의 자손 왕과 고난받는 종을 통해 회복될 메시아적 소망과 새 창조의 비전을 함께 제시합니다. 전반부가 이스라엘과 열방을 향한 심판과 바빌론 포로기를 다룬다면, 후반부는 포로 귀환 이후의 위로와 고난받는 종의 대속적 죽음, 그리고 모든 열방이 참여할 새 예루살렘과 새 하늘과 새 땅의 성취를 그립니다. 본문 자료는 이러한 거대한 흐름 속에서 바빌론 심판과 포로기 이후의 회복 및 구속의 완성을 향한 예언적 메시지의 전개 과정을 보여줍니다.",
+        "evidenceQuotes": [
+          "Isaiah lived in Jerusalem during the latter half of Israel’s kingdom period and spoke to the leaders of Jerusalem and Judah on God’s behalf.",
+          "The book of Isaiah comes to an end with a grand vision of the fulfillment of all God’s covenant promises."
+        ],
+        "summaryStatus": "ready",
+        "model": "configured AI provider",
         "summaryAttempts": [
           {
             "model": "configured AI provider",
-            "outcome": "evidence_validation_failed"
-          },
-          {
-            "model": "configured AI provider",
-            "outcome": "evidence_validation_failed"
+            "outcome": "ok"
           }
         ]
       },
@@ -190,6 +190,12 @@
       "url": "https://biblehub.com/isaiah/63.htm",
       "usedFor": "본문 배경, 역사적 무대, 원어 및 신학적 주석 참고",
       "evidenceLevel": "direct"
+    },
+    {
+      "label": "바이블프로젝트 · Isaiah",
+      "url": "https://bibleproject.com/guides/book-of-isaiah/",
+      "usedFor": "책 전체의 흐름과 본문 연결 (공식 해설 본문)",
+      "evidenceLevel": "direct"
     }
   ],
   "evidenceMeta": {
@@ -206,7 +212,7 @@
     "projectSources": {
       "bibleproject": {
         "status": "ready",
-        "summaryStatus": "failed",
+        "summaryStatus": "ready",
         "checkedAt": "2026-12-25T20:26:54.193Z"
       },
       "readingjesus": {
@@ -217,5 +223,5 @@
     }
   },
   "generatedAt": "2026-12-26T17:59:06.500Z",
-  "projectEnrichedAt": "2026-12-26T17:59:21.350Z"
+  "projectEnrichedAt": "2026-12-26T19:38:21.669Z"
 }

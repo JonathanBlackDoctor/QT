@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-31",
+    "displayDate": "2026년 12월 31일 (목)",
+    "passage": "이사야 66:1-24",
+    "title": null,
+    "status": "ok",
+    "verification": "직접 확인",
+    "path": "2026/12/2026-12-31.json"
+  },
+  {
+    "date": "2026-12-30",
+    "displayDate": "2026년 12월 30일 (수)",
+    "passage": "이사야 65:17-25",
+    "title": null,
+    "status": "ok",
+    "verification": "직접 확인",
+    "path": "2026/12/2026-12-30.json"
+  },
+  {
     "date": "2026-12-29",
     "displayDate": "2026년 12월 29일 (화)",
     "passage": "이사야 65:1-16",

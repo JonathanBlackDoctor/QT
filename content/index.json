@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "displayDate": "2027년 1월 1일 (금)",
+    "passage": "마태복음 1:1-17",
+    "title": null,
+    "status": "ok",
+    "verification": "직접 확인",
+    "path": "2027/01/2027-01-01.json"
+  },
+  {
     "date": "2026-12-31",
     "displayDate": "2026년 12월 31일 (목)",
     "passage": "이사야 66:1-24",
